@@ -1,0 +1,74 @@
+[
+    {
+        "name": "CyKOR",
+        "location": [37.585064, 127.028373],
+        "website": "https://cykor.kr/",
+        "ctftime": 369,
+        "logo": "https://cykor.kr/[CyKor]logo.png",
+        "activity": {
+            "2025": 27
+        }
+    },
+    {
+        "name": ":LOLZZ:",
+        "location": [36.371066, 127.355948],
+        "ctftime": 367339,
+        "logo": "https://ctftime.org/media/team/lolzz.png",
+        "activity": {
+            "2025": 19
+        }
+    },
+    {
+        "name": "PLUS",
+        "location": [36.013261, 129.321369],
+        "website": "https://plus.or.kr/",
+        "ctftime": 1679,
+        "logo": "https://ctftime.org/media/team/plus_logo.png",
+        "activity": {
+            "2025": 21
+        }
+    },
+    {
+        "name": "ss",
+        "location": [37.585064, 127.028373],
+        "ctftime": 16658,
+        "logo": "https://ctftime.org/media/cache/f7/47/f74770bf063563fa938c6d47efb06d57.png",
+        "activity": {
+            "2025": 19
+        }
+    },
+    {
+        "name": "KUICS",
+        "location": [37.585064, 127.028373],
+        "ctftime": 1040,
+        "logo": "https://ctftime.org/media/team/KUICS-Logo-Square-Background-Shadow.png",
+        "activity": {
+            "2025": 3
+        }
+    },
+    {
+        "name": "CHONNAM NATIONAL UNIVERSITY",
+        "location": [35.1782063, 126.9084956],
+        "ctftime": 412724,
+        "activity": {
+            "2025": 9
+        }
+    },
+    {
+        "name": "GoN",
+        "location": [36.371066, 127.355948],
+        "ctftime": 1288,
+        "logo": "https://ctftime.org//media/team/catkey_1.png",
+        "activity": {
+            "2025": 5
+        }
+    },
+    {
+        "name": "o3o",
+        "location": [37.585064, 127.028373],
+        "ctftime": 424546,
+        "activity": {
+            "2025": 0
+        }
+    }
+]
