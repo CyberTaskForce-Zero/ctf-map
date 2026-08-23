@@ -1,0 +1,102 @@
+[
+    {
+        "name": "Rea11y Annoying Bots(RAB)",
+        "location": [23.839845, 90.355479],
+        "website": "https://teamrab.me/",
+        "join": {
+            "link": "https://discord.gg/tPjvQSfuP"
+        },
+        "ctftime": 394229,
+        "logo": "https://ctftime.org/media/team/20260617_150213_1.png",
+        "activity": {
+            "2025": 61
+        }
+    },
+    {
+        "name": "R_OxPloit3rs",
+        "location": [24.365533, 88.629383],
+        "ctftime": 408809,
+        "logo": "https://ctftime.org/media/team/logo_242.jpg",
+        "activity": {
+            "2025": 34
+        }
+    },
+    {
+        "name": "Cyb3r Invasion Army(CIA)",
+        "location": [23.839845, 90.355479],
+        "website": "https://cyberinvasionarmy.com/",
+        "ctftime": 408973,
+        "logo": "https://ctftime.org/media/team/1mbcialogo-modified.png",
+        "activity": {
+            "2025": 19
+        }
+    },
+    {
+        "name": "Null Script Infiltrators",
+        "location": [23.839845, 90.355479],
+        "ctftime": 394081,
+        "logo": "https://ctftime.org/media/team/NSI.png",
+        "activity": {
+            "2025": 34
+        }
+    },
+    {
+        "name": "Team_Namikaze",
+        "location": [23.7286271, 90.3988870],
+        "ctftime": 386794,
+        "logo": "https://ctftime.org/media/team/download_90.jpg",
+        "activity": {
+            "2025": 20
+        }
+    },
+    {
+        "name": "PSTU_CtrlAltDelicious",
+        "location": [22.465265, 90.382700],
+        "ctftime": 46998,
+        "logo": "https://ctftime.org/media/team/ChatGPT_Image_Feb_25_2026_07_09_19_AM_2.png",
+        "activity": {
+            "2025": 21
+        }
+    },
+    {
+        "name": "DU_Black_Noodles",
+        "location": [23.7286271, 90.3988870],
+        "website": "https://dublacknoodles.netlify.app/",
+        "ctftime": 279896,
+        "activity": {
+            "2025": 16
+        }
+    },
+    {
+        "name": "CyberRookie",
+        "location": [23.769452, 90.404614],
+        "website": "https://cyber-rookie.xyz/",
+        "join": {
+            "link": "https://discord.gg/6yDy6gu4Xz"
+        },
+        "ctftime": 372632,
+        "logo": "https://ctftime.org/media/team/541737523_122145057014805473_3326521448444819963_n.jpg",
+        "activity": {
+            "2025": 15
+        }
+    },
+    {
+        "name": "BRACU_SHIKARI",
+        "location": [23.7725353, 90.4254262],
+        "website": "https://bracu-shikari.vercel.app/",
+        "ctftime": 433462,
+        "logo": "https://ctftime.org/media/team/Logo_BRACU-Shikari_2.png",
+        "activity": {
+            "2025": 0
+        }
+    },
+    {
+        "name": "IUT GENESIS",
+        "location": [23.948736, 90.379093],
+        "ctftime": 175924,
+        "logo": "https://ctftime.org/media/team/five_pillars_square.jpg",
+        "activity": {
+            "2025": 0
+        }
+    }
+]
